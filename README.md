@@ -1,2 +1,2 @@
-# Ola-Mundo
-Meu primeiro repositorio do curso de Git e GitHub
+# Olá, Mundo!
+Meu primeiro repositório do curso de Git e GitHub
